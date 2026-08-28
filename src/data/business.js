@@ -3,7 +3,7 @@
 
 export const business = {
   name: import.meta.env.VITE_BUSINESS_NAME || 'Dapur Nenek Rajib',
-  tagline: 'Rasa Lezat, Dibuat dengan Hati',
+  tagline: 'Rasa Lezat, Hati Jadi Senang',
   subtitle: 'Nikmati masakan rumahan favoritmu dengan berbagai pilihan menu.',
   address: import.meta.env.VITE_BUSINESS_ADDRESS || 'Jl. Anggrek, Kp. Tegalwaru Ciampea Bogor, Jawa Barat',
   hours: import.meta.env.VITE_BUSINESS_HOURS || 'Setiap hari, 09.00 - 20.00',
