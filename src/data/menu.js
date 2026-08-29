@@ -3,7 +3,7 @@
 // consistent between reloads. Swap each `image` for a real food photo before
 // launch (ideally .webp, ~800x600).
 
-export const categories = ['Semua', 'Risolis', 'Gemblong', 'Onde-Onde', 'Dadar Gulung', 'Nasi Ketan', 'Paket'];
+export const categories = ['Semua', 'Risolis', 'Gemblong', 'Onde-Onde', 'Dadar Gulung', 'Nasi Ketan', 'Paket Menu'];
 
 export const menu = [
   {
@@ -65,7 +65,7 @@ export const menu = [
     name: 'Nasi Liwet Komplit',
     description: 'Nasi gurih dengan ikan asin, tempe orek, dan lalapan segar.',
     price: 25000,
-    category: 'Paket',
+    category: 'Paket Menu',
     image: 'https://picsum.photos/seed/nasi-liwet/700/500',
     badge: null,
   },
@@ -74,7 +74,7 @@ export const menu = [
     name: 'Nasi Tumpeng Box',
     description: 'Tambahan bakso sapi untuk seblak atau mie favoritmu.',
     price: 5000,
-    category: 'Paket',
+    category: 'Paket Menu',
     image: 'https://picsum.photos/seed/topping-bakso/700/500',
     badge: null,
   },
@@ -83,7 +83,7 @@ export const menu = [
     name: 'Nasi Tumpeng Besar',
     description: 'Ceker ayam empuk, tambahan favorit pecinta seblak.',
     price: 350000,
-    category: 'Paket',
+    category: 'Paket Menu',
     image: 'https://picsum.photos/seed/topping-ceker/700/500',
     badge: null,
   },
@@ -92,7 +92,7 @@ export const menu = [
     name: 'Nasi Uduk',
     description: 'Potongan sosis untuk melengkapi seblakmu.',
     price: 5000,
-    category: 'Paket',
+    category: 'Paket Menu',
     image: 'https://picsum.photos/seed/topping-sosis/700/500',
     badge: null,
   },
