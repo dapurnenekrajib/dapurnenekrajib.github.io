@@ -8,8 +8,8 @@ export const business = {
   address: import.meta.env.VITE_BUSINESS_ADDRESS || 'Jl. Anggrek, Kp. Tegalwaru Ciampea Bogor, Jawa Barat',
   hours: import.meta.env.VITE_BUSINESS_HOURS || 'Setiap hari, 09.00 - 20.00',
   instagram: import.meta.env.VITE_BUSINESS_INSTAGRAM || '@dapurnenekrajib',
-  waNumber: import.meta.env.VITE_WA_NUMBER || '6281234567890',
-  danaNumber: import.meta.env.VITE_DANA_NUMBER || '0812-3456-7890',
+  waNumber: import.meta.env.VITE_WA_NUMBER || '6281381102499',
+  danaNumber: import.meta.env.VITE_DANA_NUMBER || '0813-8110-02499',
   danaName: import.meta.env.VITE_DANA_NAME || 'Dapur Nenek Rajib',
   dpPercent: 50,
 };

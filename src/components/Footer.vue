@@ -11,7 +11,7 @@ import { business } from '../data/business.js';
           <img src="/logo.png" alt="Logo Dapur Nenek Rajib" class="logo-img" />
           <span class="logo">{{ business.name }}</span>
         </div>
-        <p>Seblak dan masakan rumahan otentik, dimasak dengan hati dan resep turun-temurun.</p>
+        <p>Masakan rumahan yang dibuat dengan rasa yang sederhana, gurih, dan bikin kangen. Cocok untuk makan bersama keluarga, acara, maupun pesanan harian</p>
       </div>
 
       <div class="col">
