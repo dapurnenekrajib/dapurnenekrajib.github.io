@@ -46,7 +46,8 @@ function showToast(msg) {
           <span class="section-label">Tentang Kami</span>
           <h2 class="section-title">Dimasak selalu di rumah sendiri</h2>
           <p>{{ business.name }} lahir dari resep keluarga yang diwariskan turun-temurun. Setiap bumbu masakan rumahan kami dibuat dari bahan segar pilihan, tanpa buru-buru, supaya rasanya benar-benar terasa seperti masakan rumah.</p>
-          <p>Buka {{ business.hours }} — pesan kapan saja lewat WhatsApp, kami siap layani.</p>
+          <p>Buka {{ business.hours }} — pesan kapan saja lewat WhatsApp, kami siap layani, Khusus COD Konfirmasi Terlebih dahulu</p>
+          <p><MapPin :size="15" /> Bogor Ciampe Tegalwaru.</p>
         </div>
       </div>
     </section>

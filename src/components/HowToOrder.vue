@@ -14,7 +14,7 @@ const steps = [
     <div class="container">
       <div v-reveal="'up'" class="head">
         <span class="section-label">Cara Order</span>
-        <h2 class="section-title">Empat langkah sesederhana</h2>
+        <h2 class="section-title">Empat langkah sederhana</h2>
       </div>
 
       <div class="timeline">
